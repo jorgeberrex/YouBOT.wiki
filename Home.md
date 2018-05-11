@@ -1,0 +1,7 @@
+~~Welcome to the YouBOT wiki!~~ This doesn't need a wiki, I'll use this for testimonials instead
+
+# Testimonials
+
+_"You don't need this" - Jorge_
+
+_"Wow, now I can pretend I have friends" - Teejers_
