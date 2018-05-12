@@ -8,4 +8,4 @@ _"Wow, now I can pretend I have friends" - Teejers_
 
 _"when am i being paid" - Tqnk_
 
-_"Follow me on twitter @BennyDoesTheStu" - Benny_
+_"Follow me on twitter @BennyDoesTheStuf" - Benny_
